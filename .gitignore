@@ -1,0 +1,11 @@
+.build/
+.build-*/
+build/
+*.xcodeproj
+.DS_Store
+.swiftpm/
+
+# Rust build output and model binaries (re-created by scripts/build-engine.sh)
+Vendor/tinyasr/target/
+Vendor/tinyasr/models/
+Resources/Models/
